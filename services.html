@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smille</title>
+
+     <link rel="icon" type="image/png" href="img\ChatGPT Image 11 يناير 2026، 10_13_05 ص.png">
+
+    <link rel="stylesheet" href="style.css">
+      <script src='main.js'></script>
+</head>
+<body class="solutions">
+ <button id="scrollTopBtn">↑</button>
+ 
+ 
+<header>
+ 
+  <div class="container1">
+    <div class="logo">
+      <img src="img/ChatGPT Image 11 يناير 2026، 10_15_27 ص.png" alt="Logo">
+    </div>
+
+    <div class="header-center">
+      <form action="/search" method="get">
+        <input type="text" name="query" placeholder="What are you looking for?..">
+      </form>
+    </div>
+  </div>
+  <div class="container2">
+  <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+ 
+
+ 
+  
+    <nav class="nav-container2"> 
+        <a href="index.html">Home</a>
+        <a href="whyus.html">Why Us</a>
+        <a href="services.html">Services</a>
+        <a href="ourteam.html">Our Team</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="solutions.html">Dental Solutions</a>
+      
+    </nav>
+   </div>
+</header>
+<script>document.addEventListener("DOMContentLoaded", () => {
+
+  /* ===== Scroll To Top ===== */
+  const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+  if (scrollTopBtn) {
+    window.addEventListener("scroll", () => {
+      scrollTopBtn.style.display = window.scrollY > 100 ? "flex" : "none";
+    });
+
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  /* ===== Sticky Header ===== */
+  const container1 = document.querySelector(".container1");
+  const container2 = document.querySelector(".container2");
+
+  if (container1 && container2) {
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 80) {
+        container1.classList.add("hide");
+        container2.classList.add("stick");
+      } else {
+        container1.classList.remove("hide");
+        container2.classList.remove("stick");
+      }
+    });
+  }
+
+  /* ===== Hamburger ===== */
+  const hamburger = document.querySelector(".hamburger");
+  const navMenu = document.querySelector(".nav-container2");
+
+  if (hamburger && navMenu) {
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  }
+
+  /* ===== Active Page Color ===== */
+  const links = document.querySelectorAll(".nav-container2 a");
+  const currentPage = window.location.pathname.split("/").pop();
+
+  links.forEach(link => {
+    if (
+      link.getAttribute("href") === currentPage ||
+      (currentPage === "" && link.getAttribute("href") === "index.html")
+    ) {
+      link.classList.add("active");
+    }
+  });
+
+  /* ===== Slider ===== */
+  const slides = document.querySelectorAll(".image-slider .slide");
+  if (slides.length > 0) {
+    let current = 0;
+    setInterval(() => {
+      slides[current].classList.remove("active");
+      current = (current + 1) % slides.length;
+      slides[current].classList.add("active");
+    }, 5000);
+  }
+
+  /* ===== FAQ ===== */
+  const faqButtons = document.querySelectorAll(".faq-question");
+  faqButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const answer = btn.nextElementSibling;
+      btn.classList.toggle("active");
+      answer.style.display = answer.style.display === "block" ? "none" : "block";
+    });
+  });
+
+});
+
+
+
+</script>
+
+<section class="image-section">
+  <div class="image-slider">
+
+    <div class="slide active">
+      <img src="img\ozkan-guner-Pc8lpKJwecM-unsplash.jpg" alt="Fresh Coffee">
+      <div class="overlay">
+        <h1>Providing Everyone with Affordable, Quality Dental Care</h1>
+        <p>Your Smile, Our Passion: Nurturing Healthy and Beautiful Smiles</p>
+         <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img\interior-empty-modern-stomatology-orthodontic-hospital-bright-office.jpg" alt="Hot Coffee">
+      <div class="overlay">
+        <h1>Providing Everyone with Affordable, Quality Dental Care</h1>
+        <p>Your Smile, Our Passion: Nurturing Healthy and Beautiful Smiles</p>
+       <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img\professional-dentist-tools-dental-office.jpg" alt="Barista Expertise">
+      <div class="overlay">
+        <h1>Providing Everyone with Affordable, Quality Dental Care</h1>
+        <p>Your Smile, Our Passion: Nurturing Healthy and Beautiful Smiles</p>
+          <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="section2"class="section2">
+  <div class="box-container-services-boxes">
+    
+    <div class="section-heading">
+      <h1 style="  font-size: 32px;
+  color: #0d1e33;
+  margin-bottom: 70px;"><b>Enjoy Specialized Care Through Precision, Artistry, And Experience</b></h1>
+    </div>
+    <div class="services-boxes">
+
+      <div class="service-card">
+          <img src="img\pexels-shvetsa-3845626.jpg" alt="Doctor">
+      <h3>Teeth Whitening</h3>
+       <p>Teeth whitening is a popular cosmetic dental procedure designed to improve the color and brightness of teeth. It involves the application of a bleaching agent, either in-office by a dentist or at home using dentist-prescribed kits. The treatment effectively removes stains and discoloration caused by various factors, such as aging, consumption of staining foods or beverages, and tobacco use, resulting in a brighter and more attractive smile. Teeth whitening is a non-invasive and relatively quick way to enhance one’s smile, boosting confidence and overall appearance.</p>
+      </div>
+
+       <div class="service-card">
+         <img src="img\pexels-cottonbro-6528909.jpg" alt="Doctor">
+       <h3>Braces / Orthodontics</h3>
+        <p>Braces, also known as orthodontic braces or simply orthodontics, are dental devices used to correct misaligned teeth and improve a person’s bite and overall oral health. Orthodontics is the branch of dentistry that specializes in the diagnosis, prevention, and treatment of dental and facial irregularities, including malocclusions (improper bites) and misaligned teeth.</p>
+      </div>
+
+       <div class="service-card">
+          <img src="img\dentist-assisting-patient-wear-invisible-braces.jpg" alt="Doctor">
+      <h3>Certified Aligners Provider</h3>
+
+       <p>Certified aligners are modern orthodontic devices that discreetly straighten teeth. Created by qualified professionals, they offer a comfortable, customized solution for achieving a confident smile without traditional braces.
+       </p> </div>
+
+       <div class="service-card">
+      <img src="img\dentist-examining-female-patient-with-tools.jpg" alt="Doctor">
+    <h3>Temporary Filling</h3>
+        <p>A temporary filling is a short-term dental solution used to protect a damaged or decayed tooth until a more permanent restoration can be applied. It offers immediate relief and helps prevent further damage, making it a valuable part of dental care for certain situations.</p>
+      </div>
+
+       <div class="service-card">
+   <img src="img\checkup-dentist-tool-instrument-young.jpg" alt="Doctor">
+     <h3>Composite Filling</h3>
+        <p>A composite filling, also known as a tooth-colored or white filling, is a common dental treatment used to repair teeth damaged by decay or minor fractures. It is called “composite” because it’s made of a blend of resin and powdered glass, which can be color-matched to the natural shade of your teeth, making it virtually indistinguishable. Composite fillings are a popular choice due to their aesthetic appeal and ability to bond securely to the tooth, preserving its strength and function while maintaining a natural appearance.</p>
+      </div>
+
+     <div class="service-card">
+   
+          <img src="img\patient-scared-by-dental-equipment.jpg" alt="Doctor">
+     <h3>Extraction Simple</h3>
+        <p>Simple tooth extraction is a dental procedure performed to remove a tooth that is damaged, decayed, or causing pain. During this straightforward and routine procedure, the dentist uses specialized instruments to loosen and carefully remove the tooth from its socket. Simple extractions are typically performed for teeth that are visible in the mouth and have straightforward root structures, making the process relatively quick and minimally invasive. After the extraction, patients are usually provided with aftercare instructions to promote healing and prevent complications.</p>
+  
+      </div>
+     <div class="service-card">
+   
+          <img src="img\pexels-cedric-fauntleroy-4269363.jpg" alt="Doctor">
+     <h3>Denture</h3>
+        <p>Dentures are removable dental appliances used to replace missing teeth and restore oral function and aesthetics. They consist of artificial teeth set in a pink or gum-colored base made of acrylic or similar materials. Dentures can be either full (replacing all teeth in an arch) or partial (replacing a few missing teeth) and are custom-fitted to each patient’s mouth. They offer a cost-effective solution for those with missing teeth, enhancing their ability to eat, speak, and smile with confidence.</p>
+    
+      </div>
+     <div class="service-card">
+   
+          <img src="img\ozkan-guner-AWqHc49SU-c-unsplash.jpg" alt="Doctor">
+     <h3>Retainer</h3>
+        <p>A retainer is a removable or fixed dental appliance typically used after orthodontic treatment, such as braces, to maintain the new position of teeth. It helps prevent teeth from shifting back to their original alignment, ensuring a lasting and straight smile. Retainers can be made of plastic, metal, or a combination of materials, and they are customized to fit each patient’s mouth comfortably. Wearing a retainer as directed by an orthodontist is essential for maintaining the results achieved through orthodontic treatment.</p>
+    
+      </div>
+
+     <div class="service-card">
+   
+          <img src="img\caroline-lm-8BkF0sTC6Uo-unsplash.jpg" alt="Doctor">
+     <h3>Dental Crowns</h3>
+        <p>Dental crowns, often referred to as dental caps, are custom-made coverings that encase and protect a damaged or weakened tooth. They restore the tooth’s strength, shape, size, and appearance while providing long-lasting durability. Crowns can be crafted from various materials, such as porcelain, metal, or a combination, to match the natural color and function of the patient’s teeth. They are commonly used to treat severely decayed teeth, teeth with large fillings, or those that have undergone root canal therapy, ultimately preserving the tooth and improving its overall functionality.</p>
+       
+      </div>
+
+     <div class="service-card">
+   
+          <img src="img\caroline-lm-QA9fRIi6sFw-unsplash.jpg" alt="Doctor">
+     <h3>Dental Veneers</h3>
+        <p>Dental veneers are thin, custom-made shells typically made of porcelain or composite resin that are bonded to the front surface of teeth. Veneers are used to improve the appearance of teeth by correcting issues like discoloration, chips, gaps, and misalignment. They offer a minimally invasive way to achieve a more aesthetically pleasing smile with natural-looking results. Veneers are a popular cosmetic dentistry option known for their durability and ability to create a dramatic transformation in a relatively short period.</p>
+    
+      </div>
+
+     <div class="service-card">
+   
+          <img src="img\close-up-perfect-smile.jpg" alt="Doctor">
+      <h3>Hollywood Smile</h3>
+        <p>The term “Hollywood smile” refers to a dental makeover that results in a radiant and perfectly aligned set of teeth, often associated with the flawless smiles of Hollywood celebrities. Achieving a Hollywood smile typically involves a combination of cosmetic dentistry procedures, such as teeth whitening, dental veneers, crowns, and orthodontics, to create a symmetrical, bright, and stunning smile. This customized smile enhancement aims to boost confidence and improve aesthetics, and it has become a popular trend in cosmetic dentistry, sought after by individuals looking to achieve a dazzling, red-carpet-worthy smile.</p>
+     
+      </div>
+
+     <div class="service-card">
+   
+          <img src="img\quang-tri-nguyen-VckdJzo7ig0-unsplash.jpg" alt="Doctor">
+     <h3>Root Canal</h3>
+        <p>A root canal is a dental procedure that treats a tooth with a damaged or infected pulp (the innermost part of the tooth). During a root canal, the dentist or endodontist removes the infected or inflamed pulp, cleans and disinfects the inside of the tooth, and seals it to prevent further infection. This procedure is crucial for saving a tooth that might otherwise need to be extracted. Root canals are generally performed to alleviate pain, restore oral health, and maintain the function of the natural tooth.</p>
+
+      </div>
+
+     <div class="service-card">
+   
+          <img src="img\closeup-young-woman-having-her-teeth-whitened-with-ultraviolet-light-dental-clinic.jpg" alt="Doctor">
+     <h3>Scaling & Polish</h3>
+        <p>Scaling and polishing are essential dental procedures that help maintain oral health and keep teeth and gums clean.</p>  
+
+      </div>
+  </div>
+</section>
+<!---
+<section class="section6">
+    <h1><b>Enjoy Specialized Care Through Precision, Artistry, And Experience</b></h1>
+  <div class="flip-container">
+
+  <div class="flip-card">
+    <div class="flip-inner">
+
+    
+      <div class="flip-front">
+        <img src="img\pexels-shvetsa-3845626.jpg" alt="Doctor">
+      </div>
+
+     
+      <div class="flip-back">
+        <h3>Teeth Whitening</h3>
+        <p>Teeth whitening is a popular cosmetic dental procedure designed to improve the color and brightness of teeth. It involves the application of a bleaching agent, either in-office by a dentist or at home using dentist-prescribed kits. The treatment effectively removes stains and discoloration caused by various factors, such as aging, consumption of staining foods or beverages, and tobacco use, resulting in a brighter and more attractive smile. Teeth whitening is a non-invasive and relatively quick way to enhance one’s smile, boosting confidence and overall appearance.</p>
+      </div>
+
+    </div>
+  </div>
+
+    <div class="flip-card">
+    <div class="flip-inner">
+
+   
+      <div class="flip-front">
+        <img src="img\pexels-cottonbro-6528909.jpg" alt="Doctor">
+      </div>
+
+     
+      <div class="flip-back">
+        <h3>Braces / Orthodontics</h3>
+        <p>Braces, also known as orthodontic braces or simply orthodontics, are dental devices used to correct misaligned teeth and improve a person’s bite and overall oral health. Orthodontics is the branch of dentistry that specializes in the diagnosis, prevention, and treatment of dental and facial irregularities, including malocclusions (improper bites) and misaligned teeth.</p>
+      </div>
+
+    </div>
+  </div>
+    <div class="flip-card">
+    <div class="flip-inner">
+
+      <div class="flip-front">
+        <img src="img\young-female-patient-visiting-dentist-office.jpg" alt="Doctor">
+      </div>
+
+    
+      <div class="flip-back">
+        <h3>Temporary Filling</h3>
+        <p>A temporary filling is a short-term dental solution used to protect a damaged or decayed tooth until a more permanent restoration can be applied. It offers immediate relief and helps prevent further damage, making it a valuable part of dental care for certain situations.</p>
+      </div>
+
+    </div>
+  </div>
+    <div class="flip-card">
+    <div class="flip-inner">
+
+      <div class="flip-front">
+        <img src="img\beautiful-girl-sitting-dentist-s-office.jpg" alt="Doctor">
+      </div>
+
+      <div class="flip-back">
+        <h3>Temporary Filling</h3>
+        <p>A temporary filling is a short-term dental solution used to protect a damaged or decayed tooth until a more permanent restoration can be applied. It offers immediate relief and helps prevent further damage, making it a valuable part of dental care for certain situations.</p>
+      </div>
+
+    </div>
+  </div>
+  <div class="flip-card">
+    <div class="flip-inner">
+
+ 
+      <div class="flip-front">
+        <img src="img\ozkan-guner-AWqHc49SU-c-unsplash.jpg" alt="Doctor">
+      </div>
+
+     
+      <div class="flip-back">
+        <h3>Composite Filling</h3>
+        <p>A composite filling, also known as a tooth-colored or white filling, is a common dental treatment used to repair teeth damaged by decay or minor fractures. It is called “composite” because it’s made of a blend of resin and powdered glass, which can be color-matched to the natural shade of your teeth, making it virtually indistinguishable. Composite fillings are a popular choice due to their aesthetic appeal and ability to bond securely to the tooth, preserving its strength and function while maintaining a natural appearance.</p>
+      </div>
+
+    </div>
+  </div><div class="flip-card">
+    <div class="flip-inner">
+
+      
+      <div class="flip-front">
+        <img src="img\young-female-patient-visiting-dentist-office.jpg" alt="Doctor">
+      </div>
+
+    
+      <div class="flip-back">
+        <h3>Extraction Simple</h3>
+        <p>Simple tooth extraction is a dental procedure performed to remove a tooth that is damaged, decayed, or causing pain. During this straightforward and routine procedure, the dentist uses specialized instruments to loosen and carefully remove the tooth from its socket. Simple extractions are typically performed for teeth that are visible in the mouth and have straightforward root structures, making the process relatively quick and minimally invasive. After the extraction, patients are usually provided with aftercare instructions to promote healing and prevent complications.</p>
+      </div>
+
+    </div>
+  </div>
+  <div class="flip-card">
+    <div class="flip-inner">
+
+ 
+      <div class="flip-front">
+        <img src="img\young-female-patient-visiting-dentist-office.jpg" alt="Doctor">
+      </div>
+
+     
+      <div class="flip-back">
+        <h3>Denture</h3>
+        <p>Dentures are removable dental appliances used to replace missing teeth and restore oral function and aesthetics. They consist of artificial teeth set in a pink or gum-colored base made of acrylic or similar materials. Dentures can be either full (replacing all teeth in an arch) or partial (replacing a few missing teeth) and are custom-fitted to each patient’s mouth. They offer a cost-effective solution for those with missing teeth, enhancing their ability to eat, speak, and smile with confidence.</p>
+      </div>
+
+    </div>
+  </div>
+  <div class="flip-card">
+    <div class="flip-inner">
+
+     
+      <div class="flip-front">
+        <img src="img\young-female-patient-visiting-dentist-office.jpg" alt="Doctor">
+      </div>
+
+      
+      <div class="flip-back">
+        <h3>Retainer</h3>
+        <p>A retainer is a removable or fixed dental appliance typically used after orthodontic treatment, such as braces, to maintain the new position of teeth. It helps prevent teeth from shifting back to their original alignment, ensuring a lasting and straight smile. Retainers can be made of plastic, metal, or a combination of materials, and they are customized to fit each patient’s mouth comfortably. Wearing a retainer as directed by an orthodontist is essential for maintaining the results achieved through orthodontic treatment.</p>
+      </div>
+
+    </div>
+  </div>
+  <div class="flip-card">
+    <div class="flip-inner">
+
+      <div class="flip-front">
+        <img src="img\young-female-patient-visiting-dentist-office.jpg" alt="Doctor">
+      </div>
+
+ 
+      <div class="flip-back">
+        <h3>Dental Crowns</h3>
+        <p>Dental crowns, often referred to as dental caps, are custom-made coverings that encase and protect a damaged or weakened tooth. They restore the tooth’s strength, shape, size, and appearance while providing long-lasting durability. Crowns can be crafted from various materials, such as porcelain, metal, or a combination, to match the natural color and function of the patient’s teeth. They are commonly used to treat severely decayed teeth, teeth with large fillings, or those that have undergone root canal therapy, ultimately preserving the tooth and improving its overall functionality.</p>
+      </div>
+
+    </div>
+  </div>
+   <div class="flip-card">
+    <div class="flip-inner">
+
+      <div class="flip-front">
+        <img src="img\pexels-cedric-fauntleroy-4269363.jpg" alt="Doctor">
+      </div>
+
+     
+      <div class="flip-back">
+        <h3>Dental Veneers</h3>
+        <p>Dental veneers are thin, custom-made shells typically made of porcelain or composite resin that are bonded to the front surface of teeth. Veneers are used to improve the appearance of teeth by correcting issues like discoloration, chips, gaps, and misalignment. They offer a minimally invasive way to achieve a more aesthetically pleasing smile with natural-looking results. Veneers are a popular cosmetic dentistry option known for their durability and ability to create a dramatic transformation in a relatively short period.</p>
+      </div>
+
+    </div>
+  </div>
+   <div class="flip-card">
+    <div class="flip-inner">
+
+    
+      <div class="flip-front">
+        <img src="img\close-up-perfect-smile.jpg" alt="Doctor">
+      </div>
+
+    
+      <div class="flip-back">
+        <h3>Hollywood Smile</h3>
+        <p>The term “Hollywood smile” refers to a dental makeover that results in a radiant and perfectly aligned set of teeth, often associated with the flawless smiles of Hollywood celebrities. Achieving a Hollywood smile typically involves a combination of cosmetic dentistry procedures, such as teeth whitening, dental veneers, crowns, and orthodontics, to create a symmetrical, bright, and stunning smile. This customized smile enhancement aims to boost confidence and improve aesthetics, and it has become a popular trend in cosmetic dentistry, sought after by individuals looking to achieve a dazzling, red-carpet-worthy smile.</p>
+      </div>
+
+    </div>
+  </div>
+   <div class="flip-card">
+    <div class="flip-inner">
+
+      
+      <div class="flip-front">
+        <img src="img\young-female-patient-visiting-dentist-office.jpg" alt="Doctor">
+      </div>
+
+    
+      <div class="flip-back">
+        <h3>Root Canal</h3>
+        <p>A root canal is a dental procedure that treats a tooth with a damaged or infected pulp (the innermost part of the tooth). During a root canal, the dentist or endodontist removes the infected or inflamed pulp, cleans and disinfects the inside of the tooth, and seals it to prevent further infection. This procedure is crucial for saving a tooth that might otherwise need to be extracted. Root canals are generally performed to alleviate pain, restore oral health, and maintain the function of the natural tooth.</p>  </div>
+
+    </div>
+  </div>
+   <div class="flip-card">
+    <div class="flip-inner">
+
+      <div class="flip-front">
+        <img src="img\jonathan-borba-hl6uG9cHW5A-unsplash.jpg" alt="Doctor">
+      </div>
+
+     
+      <div class="flip-back">
+        <h3>Scaling & Polish</h3>
+        <p>Scaling and polishing are essential dental procedures that help maintain oral health and keep teeth and gums clean.</p>   </div>
+
+    </div>
+  </div>
+</div>-->
+
+</section>
+<footer class="footer">
+  <div class="footer-main">
+
+
+    <div class="footer-brand">
+      <img src="img/ChatGPT Image 11 يناير 2026، 10_15_27 ص.png" alt="Rawnak MC Logo">
+  
+    </div>
+
+    <div class="footer-links">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="whyus.html">Why Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="ourteam.html">Our Team</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-services">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Root Canal Treatment</a></li>
+        <li><a href="#">Dental Crowns</a></li>
+        <li><a href="#">Teeth Whitening</a></li>
+        <li><a href="#">Orthodontic Braces</a></li>
+        <li><a href="#">Invisible Aligners</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-services">
+      <h4>Other Services</h4>
+      <ul>
+        <li><a href="#">Certified Aligners</a></li>
+        <li><a href="#">Cosmetic Dentistry</a></li>
+        <li><a href="#">Dental Veneer</a></li>
+        <li><a href="#">Scaling and Polishing</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <ul>
+        <li>Phone: <a href="tel:+972020000000">+972 02 0000000</a></li>
+        <li>Mobile: <a href="tel:+97250000000">+972 50 000 000</a></li>
+        <li>Email: <a href="mailto:smille@gmail.com">smille@gmail.com</a></li>
+        <li>Address: New York, USA</li>
+      </ul>
+
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 boshra-elkateeb
+  </div>
+</footer>
+</body></html>

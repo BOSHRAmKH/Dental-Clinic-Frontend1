@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smille</title>
+
+     <link rel="icon" type="image/png" href="img\ChatGPT Image 11 يناير 2026، 10_13_05 ص.png">
+
+    <link rel="stylesheet" href="style.css">
+      <script src='main.js'></script>
+</head>
+<body class="services">
+ <button id="scrollTopBtn">↑</button>
+ 
+ 
+<header>
+  <div class="container1">
+    <div class="logo">
+      <img src="img/ChatGPT Image 11 يناير 2026، 10_15_27 ص.png" alt="Logo">
+    </div>
+
+    <div class="header-center">
+      <form action="/search" method="get">
+        <input type="text" name="query" placeholder="What are you looking for?..">
+      </form>
+    </div>
+  </div>
+  <div class="container2">
+  <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+ 
+
+  
+    <nav class="nav-container2"> 
+        <a href="index.html">Home</a>
+        <a href="whyus.html">Why Us</a>
+        <a href="services.html">Services</a>
+        <a href="ourteam.html">Our Team</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="solutions.html">Dental Solutions</a>
+      
+    </nav>
+   </div>
+</header>
+<script>document.addEventListener("DOMContentLoaded", () => {
+
+  /* ===== Scroll To Top ===== */
+  const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+  if (scrollTopBtn) {
+    window.addEventListener("scroll", () => {
+      scrollTopBtn.style.display = window.scrollY > 100 ? "flex" : "none";
+    });
+
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  /* ===== Sticky Header ===== */
+  const container1 = document.querySelector(".container1");
+  const container2 = document.querySelector(".container2");
+
+  if (container1 && container2) {
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 80) {
+        container1.classList.add("hide");
+        container2.classList.add("stick");
+      } else {
+        container1.classList.remove("hide");
+        container2.classList.remove("stick");
+      }
+    });
+  }
+
+  /* ===== Hamburger ===== */
+  const hamburger = document.querySelector(".hamburger");
+  const navMenu = document.querySelector(".nav-container2");
+
+  if (hamburger && navMenu) {
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  }
+
+  /* ===== Active Page Color ===== */
+  const links = document.querySelectorAll(".nav-container2 a");
+  const currentPage = window.location.pathname.split("/").pop();
+
+  links.forEach(link => {
+    if (
+      link.getAttribute("href") === currentPage ||
+      (currentPage === "" && link.getAttribute("href") === "index.html")
+    ) {
+      link.classList.add("active");
+    }
+  });
+
+  /* ===== Slider ===== */
+  const slides = document.querySelectorAll(".image-slider .slide");
+  if (slides.length > 0) {
+    let current = 0;
+    setInterval(() => {
+      slides[current].classList.remove("active");
+      current = (current + 1) % slides.length;
+      slides[current].classList.add("active");
+    }, 5000);
+  }
+
+  /* ===== FAQ ===== */
+  const faqButtons = document.querySelectorAll(".faq-question");
+  faqButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const answer = btn.nextElementSibling;
+      btn.classList.toggle("active");
+      answer.style.display = answer.style.display === "block" ? "none" : "block";
+    });
+  });
+
+});
+
+
+
+</script>
+
+<section class="image-section">
+  <div class="image-slider">
+
+    <div class="slide active">
+      <img src="img\ozkan-guner-Pc8lpKJwecM-unsplash.jpg" alt="Fresh Coffee">
+      <div class="overlay">
+        <h1>Welcome to Smile Medical Center</h1>
+        <p>Best Dental Clinic: Comprehensive Care</p>
+         <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img\interior-empty-modern-stomatology-orthodontic-hospital-bright-office.jpg" alt="Hot Coffee">
+      <div class="overlay">
+        <h1>your health partner in dental wellness</h1>
+        <p>The Best Care for Your Smile: Smile Medical Center</p>
+       <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img\professional-dentist-tools-dental-office.jpg" alt="Barista Expertise">
+      <div class="overlay">
+        <h1>Complete Dental Care: Smile Center</h1>
+        <p>The Leading Dental Clinic: Integrated Care</p>
+      <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="solutions-section">
+
+  <h1 class="solutions-title">Dental Medical Solutions</h1>
+  <p class="solutions-subtitle">
+    Advanced dental solutions designed to restore, enhance, and protect your smile.
+  </p>
+
+  <div class="solutions-container">
+
+
+    <div class="solution-card">
+      <img src="img\pexels-karola-g-6627605.jpg" alt="Dental Implants">
+      <div class="solution-content">
+        <h2>Dental Implants</h2>
+        <p>
+          A permanent solution to replace missing teeth.
+          Dental implants restore function, appearance, and confidence
+          using advanced surgical techniques.
+        </p>
+      </div>
+    </div>
+
+  
+    <div class="solution-card reverse">
+      <img src="img\pexels-cottonbro-6528909.jpg" alt="Orthodontics">
+      <div class="solution-content">
+        <h2>Orthodontic Solutions</h2>
+        <p>
+          Modern orthodontic treatments including braces and clear aligners
+          to correct alignment issues and improve oral health.
+        </p>
+      </div>
+    </div>
+
+    <div class="solution-card">
+      <img src="img\closeup-young-woman-having-her-teeth-whitened-with-ultraviolet-light-dental-clinic.jpg" alt="Cosmetic Dentistry">
+      <div class="solution-content">
+        <h2>Cosmetic Dentistry</h2>
+        <p>
+          Enhance your smile with teeth whitening, veneers,
+          and complete smile makeover solutions.
+        </p>
+      </div>
+    </div>
+
+    <div class="solution-card reverse">
+      <img src="img\ozkan-guner-AWqHc49SU-c-unsplash.jpg" alt="Root Canal Treatment">
+      <div class="solution-content">
+        <h2>Root Canal Treatment</h2>
+        <p>
+          Pain-free root canal procedures designed to save damaged teeth
+          and eliminate infection using modern techniques.
+        </p>
+      </div>
+    </div>
+<div class="solution-card">
+  <img src="img\dentist-examining-female-patient-with-tools.jpg" alt="Teeth Cleaning & Polishing">
+  <div class="solution-content">
+    <h2>Teeth Cleaning & Polishing</h2>
+    <p>
+      Professional cleaning and polishing to remove plaque and tartar,
+      helping maintain healthy teeth and gums.
+    </p>
+  </div>
+</div>
+
+<div class="solution-card reverse">
+  <img src="img\kamal-hoseinianzade-s5TU52ZjaFA-unsplash.jpg" alt="Gum Disease Treatment">
+  <div class="solution-content">
+    <h2>Gum Disease Treatment</h2>
+    <p>
+      Comprehensive treatment for gum infections designed to protect
+      your oral health and prevent tooth loss.
+    </p>
+  </div>
+</div>
+
+<div class="solution-card">
+  <img src="img\pexels-cedric-fauntleroy-4269363.jpg" alt="Dental Crowns & Bridges">
+  <div class="solution-content">
+    <h2>Dental Crowns & Bridges</h2>
+    <p>
+      High-quality crowns and bridges that restore damaged or missing
+      teeth with a natural look and feel.
+    </p>
+  </div>
+</div>
+
+<div class="solution-card reverse">
+  <img src="img\geo-days--_u2i16I-jc-unsplash.jpg" alt="Cosmetic Dental Fillings">
+  <div class="solution-content">
+    <h2>Cosmetic Dental Fillings</h2>
+    <p>
+      Tooth-colored fillings used to repair cavities while preserving
+      the natural beauty of your smile.
+    </p>
+  </div>
+</div>
+
+<div class="solution-card">
+  <img src="img\anxious-young-blonde-slavic-woman-putting-hand-her-face-looking.jpg" alt="Pediatric Dentistry">
+  <div class="solution-content">
+    <h2>Pediatric Dentistry</h2>
+    <p>
+      Gentle and specialized dental care for children focused on
+      prevention, comfort, and healthy smiles.
+    </p>
+  </div>
+</div>
+
+<div class="solution-card reverse">
+  <img src="img\pexels-shvetsa-3845761.jpg" alt="Oral & Maxillofacial Surgery">
+  <div class="solution-content">
+    <h2>Oral & Maxillofacial Surgery</h2>
+    <p>
+      Advanced surgical procedures including wisdom tooth removal
+      and complex dental treatments.
+    </p>
+  </div>
+</div>
+
+  </div>
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-main">
+
+    <div class="footer-brand">
+      <img src="img/ChatGPT Image 11 يناير 2026، 10_15_27 ص.png" alt="Rawnak MC Logo">
+  
+    </div>
+
+    <div class="footer-links">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="whyus.html">Why Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="ourteam.html">Our Team</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-services">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Root Canal Treatment</a></li>
+        <li><a href="#">Dental Crowns</a></li>
+        <li><a href="#">Teeth Whitening</a></li>
+        <li><a href="#">Orthodontic Braces</a></li>
+        <li><a href="#">Invisible Aligners</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-services">
+      <h4>Other Services</h4>
+      <ul>
+        <li><a href="#">Certified Aligners</a></li>
+        <li><a href="#">Cosmetic Dentistry</a></li>
+        <li><a href="#">Dental Veneer</a></li>
+        <li><a href="#">Scaling and Polishing</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <ul>
+        <li>Phone: <a href="tel:+972020000000">+972 02 0000000</a></li>
+        <li>Mobile: <a href="tel:+97250000000">+972 50 000 000</a></li>
+        <li>Email: <a href="mailto:smille@gmail.com">smille@gmail.com</a></li>
+        <li>Address: New York, USA</li>
+      </ul>
+
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 boshra-elkateeb
+  </div>
+</footer>
+</body></html>

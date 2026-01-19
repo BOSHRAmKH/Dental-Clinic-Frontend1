@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smille</title>
+
+     <link rel="icon" type="image/png" href="img\ChatGPT Image 11 يناير 2026، 10_13_05 ص.png">
+    
+    <link rel="stylesheet" href="style.css">
+      <script src='main.js'></script>
+</head>
+<body class="ourteam">
+ <button id="scrollTopBtn">↑</button>
+ 
+ 
+<header>
+ 
+  <div class="container1">
+    <div class="logo">
+      <img src="img/ChatGPT Image 11 يناير 2026، 10_15_27 ص.png" alt="Logo">
+    </div>
+
+    <div class="header-center">
+      <form action="/search" method="get">
+        <input type="text" name="query" placeholder="What are you looking for?..">
+      </form>
+    </div>
+  </div>
+  <div class="container2">
+  <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+ 
+
+    <nav class="nav-container2"> 
+        <a href="index.html">Home</a>
+        <a href="whyus.html">Why Us</a>
+        <a href="services.html">Services</a>
+        <a href="ourteam.html">Our Team</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="solutions.html">Dental Solutions</a>
+      
+    </nav>
+   </div>
+</header>
+
+<script>document.addEventListener("DOMContentLoaded", () => {
+
+  /* ===== Scroll To Top ===== */
+  const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+  if (scrollTopBtn) {
+    window.addEventListener("scroll", () => {
+      scrollTopBtn.style.display = window.scrollY > 100 ? "flex" : "none";
+    });
+
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  /* ===== Sticky Header ===== */
+  const container1 = document.querySelector(".container1");
+  const container2 = document.querySelector(".container2");
+
+  if (container1 && container2) {
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 80) {
+        container1.classList.add("hide");
+        container2.classList.add("stick");
+      } else {
+        container1.classList.remove("hide");
+        container2.classList.remove("stick");
+      }
+    });
+  }
+
+  /* ===== Hamburger ===== */
+  const hamburger = document.querySelector(".hamburger");
+  const navMenu = document.querySelector(".nav-container2");
+
+  if (hamburger && navMenu) {
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  }
+
+  /* ===== Active Page Color ===== */
+  const links = document.querySelectorAll(".nav-container2 a");
+  const currentPage = window.location.pathname.split("/").pop();
+
+  links.forEach(link => {
+    if (
+      link.getAttribute("href") === currentPage ||
+      (currentPage === "" && link.getAttribute("href") === "index.html")
+    ) {
+      link.classList.add("active");
+    }
+  });
+
+  /* ===== Slider ===== */
+  const slides = document.querySelectorAll(".image-slider .slide");
+  if (slides.length > 0) {
+    let current = 0;
+    setInterval(() => {
+      slides[current].classList.remove("active");
+      current = (current + 1) % slides.length;
+      slides[current].classList.add("active");
+    }, 5000);
+  }
+
+  /* ===== FAQ ===== */
+  const faqButtons = document.querySelectorAll(".faq-question");
+  faqButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const answer = btn.nextElementSibling;
+      btn.classList.toggle("active");
+      answer.style.display = answer.style.display === "block" ? "none" : "block";
+    });
+  });
+
+});
+
+
+
+</script>
+
+
+<section class="image-section">
+  <div class="image-slider">
+
+    <div class="slide active">
+      <img src="img\ozkan-guner-Pc8lpKJwecM-unsplash.jpg" alt="Fresh Coffee">
+      <div class="overlay">
+        <h1>Dentists</h1>
+        <p>Our Experienced Dentists</p>
+         <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img\interior-empty-modern-stomatology-orthodontic-hospital-bright-office.jpg" alt="Hot Coffee">
+      <div class="overlay">
+        <h1>Dentists</h1>
+        <p>Our Experienced Dentistsr</p>
+       <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img\professional-dentist-tools-dental-office.jpg" alt="Barista Expertise">
+      <div class="overlay">
+        <h1>Dentists</h1>
+        <p>Our Experienced Dentists</p>
+      <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="section2" class="section2">
+  <div class="team-header">
+    <h1>Meet Our <span>Experienced Dentists</span></h1>
+    <h3>Meet Indian Doctor in Ajman – Doctor Musthafa Smille</h3>
+  </div>
+
+      <div class="team-container">
+
+          <div class="Team-box">
+              <img src="img\filip-rankovic-grobgaard-9_1Y_IKP4tY-unsplash.jpg" alt="">
+              <h2>Dr Mohamed Musthafa</h2>
+              <p>Specialist Orthodontist</p>
+          </div>
+
+          <div class="Team-box">
+              <img src="img\geo-days--_u2i16I-jc-unsplash.jpg" alt="">
+              <h2>Dr Muneera Musthafa</h2>
+              <p>GP Dentist</p>
+          </div>
+
+          <div class="Team-box">
+              <img src="img\pexels-cedric-fauntleroy-4269363.jpg" alt="">
+              <h2>Dr Arshiya Firdous</h2>
+              <p>Gp Periodontist</p>
+          </div>
+   <div class="Team-box">
+              <img src="img\pexels-tima-miroshnichenko-5355852.jpg" alt="">
+              <h2>Dr. Sherin Alnazli</h2>
+              <p>General Dentist</p>
+          </div>
+             <div class="Team-box">
+              <img src="img\pexels-pavel-danilyuk-6812503.jpg" alt="">
+              <h2>Dr Mohamed shafi</h2>
+              <p>General Dentist</p>
+          </div>
+             <div class="Team-box">
+              <img src="img\pexels-shvetsa-3845761.jpg" alt="">
+              <h2>Dr Arshiya Firdous</h2>
+              <p>Gp Periodontist</p>
+          </div>
+             <div class="Team-box">
+              <img src="img\young-man-receiving-orthodontic-treatment-dental-office.jpg" alt="">
+              <h2>julia Emmanuel</h2>
+              <p>Specialist Orthodotist</p>
+          </div>
+      </div>
+</section>
+
+
+<section class="section3">
+    <h1>About our Dentists</h1>
+    <p>Smille Medical Center is proudly led by Dr. Mohamed Musthafa, a Special Orthodontist, and Dr. Muneera Musthafa, a GP Dentist. They are supported by a dedicated team of certified and qualified Indian doctors in Ajman, each recognized for their clinical expertise and commitment to quality care. Our doctors continuously strive to enhance their skills and stay updated with the latest innovations in dental treatments. With numerous accreditations and a passion for personalized care, they ensure each patient receives the most advanced and tailored treatment to meet their unique needs.</p>
+</section>
+<section class="cta-section">
+  <h1>Ready for a Beautiful Smile?</h1>
+  <p>Book Your Consultation with Our Experts Today!</p>
+</section>
+
+<section id="section5">
+
+ 
+  <div class="conteanar1">
+    <div class="text-left">
+     <h1>Our Services</h1>
+       <p>At Rawnak Medical Center, we believe that having the best facilities is crucial for delivering comprehensive and exceptional dental care. Our clinic is equipped with the latest technology in teeth cleaning and advanced machinery for performing procedures such as root canal treatments, Hollywood smile makeovers, and a wide range of preventive, restorative, and cosmetic dental services.
+
+We’ve designed our waiting rooms and treatment areas to be both comfortable and welcoming, ensuring that patients feel at ease and relaxed—free from any anxiety or nervousness. Our commitment to hygiene and cleanliness is unwavering; we ensure strict sterilization protocols after each procedure to prevent the spread of infections, especially in the post-Covid era. In addition to our latest facilities and meticulous hygiene standards, we offer treatments at affordable rates, making quality dental care accessible to everyone.</p>
+   <h3><b>Let Us Help You Maintain Optimal Oral Health,  Schedule Your Preventive Care Appointment Now!</b></h3>
+   </div>
+    <img src="img\beautiful-girl-sitting-dentist-s-office.jpg" alt="Dental Treatments">
+ 
+  </div>
+
+ 
+  <div class="conteanar2">
+    <div class="text-right">
+      <h1>State-of-the-Art Facilities</h1>
+      <p> Let Us Help You Maintain Optimal Oral Health, Schedule Your Preventive Care Appointment Now!</p>   <ul>
+         <h3><b>Let Us Help You Maintain Optimal Oral Health, Schedule Your Preventive Care Appointment Now!</b></h3> 
+    
+    </div>
+       <img src="img\caroline-lm--m-4tYmtLlI-unsplash.jpg" alt="Dental Care">
+  </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-main">
+
+ 
+    <div class="footer-brand">
+      <img src="img/ChatGPT Image 11 يناير 2026، 10_15_27 ص.png" alt="Rawnak MC Logo">
+  
+    </div>
+
+
+    <div class="footer-links">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="whyus.html">Why Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="ourteam.html">Our Team</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+      </ul>
+    </div>
+
+   
+    <div class="footer-services">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Root Canal Treatment</a></li>
+        <li><a href="#">Dental Crowns</a></li>
+        <li><a href="#">Teeth Whitening</a></li>
+        <li><a href="#">Orthodontic Braces</a></li>
+        <li><a href="#">Invisible Aligners</a></li>
+      </ul>
+    </div>
+
+
+    <div class="footer-services">
+      <h4>Other Services</h4>
+      <ul>
+        <li><a href="#">Certified Aligners</a></li>
+        <li><a href="#">Cosmetic Dentistry</a></li>
+        <li><a href="#">Dental Veneer</a></li>
+        <li><a href="#">Scaling and Polishing</a></li>
+      </ul>
+    </div>
+
+  
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <ul>
+        <li>Phone: <a href="tel:+972020000000">+972 02 0000000</a></li>
+        <li>Mobile: <a href="tel:+97250000000">+972 50 000 000</a></li>
+        <li>Email: <a href="mailto:smille@gmail.com">smille@gmail.com</a></li>
+        <li>Address: New York, USA</li>
+      </ul>
+
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 boshra-elkateeb
+  </div>
+</footer>
+</body></html>

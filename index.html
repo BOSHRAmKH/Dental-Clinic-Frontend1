@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smille</title>
+
+     <link rel="icon" type="image/png" href="img\ChatGPT Image 11 يناير 2026، 10_13_05 ص.png">
+ 
+    <link rel="stylesheet" href="style.css">
+      <script src='main.js'></script>
+      <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+ <button id="scrollTopBtn">↑</button>
+ 
+ <!---
+<header>
+  
+  <div class="container1">
+    <div class="logo">
+      <img src="img/ChatGPT Image 11 يناير 2026، 10_15_27 ص.png" alt="Logo">
+    </div>
+
+    <div class="header-center">
+      <form action="/search" method="get">
+        <input type="text" name="query" placeholder="What are you looking for?..">
+      </form>
+    </div>
+  </div>
+  <div class="container2">
+  <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+ 
+
+  
+    <nav class="nav-container2"> 
+        <a href="index.html">Home</a>
+        <a href="whyus.html">Why Us</a>
+        <a href="services.html">Services</a>
+        <a href="ourteam.html">Our Team</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="solutions.html">Dental Solutions</a>
+      
+    </nav>
+   </div>
+</header>*/-->
+<header>
+  <div class="container1">
+    <div class="logo">
+      <img src="img/ChatGPT Image 11 يناير 2026، 10_15_27 ص.png" alt="Logo">
+    </div>
+    <div class="header-center">
+      <form action="/search" method="get">
+        <input type="text" name="query" placeholder="What are you looking for?..">
+      </form>
+    </div>
+  </div>
+
+  <div class="container2">
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="nav-container2">
+      <a href="index.html">Home</a>
+      <a href="whyus.html">Why Us</a>
+      <a href="services.html">Services</a>
+      <a href="ourteam.html">Our Team</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="solutions.html">Dental Solutions</a>
+    </nav>
+  </div>
+</header>
+
+
+
+<script>document.addEventListener("DOMContentLoaded", () => {
+
+  /* ===== Scroll To Top ===== */
+  const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+  if (scrollTopBtn) {
+    window.addEventListener("scroll", () => {
+      scrollTopBtn.style.display = window.scrollY > 100 ? "flex" : "none";
+    });
+
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  /* ===== Sticky Header ===== */
+  const container1 = document.querySelector(".container1");
+  const container2 = document.querySelector(".container2");
+
+  if (container1 && container2) {
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 80) {
+        container1.classList.add("hide");
+        container2.classList.add("stick");
+      } else {
+        container1.classList.remove("hide");
+        container2.classList.remove("stick");
+      }
+    });
+  }
+
+  /* ===== Hamburger ===== */
+  const hamburger = document.querySelector(".hamburger");
+  const navMenu = document.querySelector(".nav-container2");
+
+  if (hamburger && navMenu) {
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  }
+
+  /* ===== Active Page Color ===== */
+  const links = document.querySelectorAll(".nav-container2 a");
+  const currentPage = window.location.pathname.split("/").pop();
+
+  links.forEach(link => {
+    if (
+      link.getAttribute("href") === currentPage ||
+      (currentPage === "" && link.getAttribute("href") === "index.html")
+    ) {
+      link.classList.add("active");
+    }
+  });
+
+  /* ===== Slider ===== */
+  const slides = document.querySelectorAll(".image-slider .slide");
+  if (slides.length > 0) {
+    let current = 0;
+    setInterval(() => {
+      slides[current].classList.remove("active");
+      current = (current + 1) % slides.length;
+      slides[current].classList.add("active");
+    }, 5000);
+  }
+
+  /* ===== FAQ ===== */
+  const faqButtons = document.querySelectorAll(".faq-question");
+  faqButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const answer = btn.nextElementSibling;
+      btn.classList.toggle("active");
+      answer.style.display = answer.style.display === "block" ? "none" : "block";
+    });
+  });
+
+});
+
+
+
+</script>
+<section class="image-section">
+  <div class="image-slider">
+
+    <div class="slide active">
+      <img src="img\ozkan-guner-Pc8lpKJwecM-unsplash.jpg" alt="Fresh Coffee">
+      <div class="overlay">
+        <h1>Welcome to Smile Medical Center</h1>
+        <p>Best Dental Clinic: Comprehensive Care</p>
+         <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img\interior-empty-modern-stomatology-orthodontic-hospital-bright-office.jpg" alt="Hot Coffee">
+      <div class="overlay">
+        <h1>your health partner in dental wellness</h1>
+        <p>The Best Care for Your Smile: Smile Medical Center</p>
+       <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img\professional-dentist-tools-dental-office.jpg" alt="Barista Expertise">
+      <div class="overlay">
+        <h1>Complete Dental Care: Smile Center</h1>
+        <p>The Leading Dental Clinic: Integrated Care</p>
+      <button class="contactbtn">Contact Us</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="section2"class="section2">
+   <div class="box">
+    <div class="box-title">
+    <img src="img/icons8-dentist-50.png">
+    <h1>A Team OF Certified Dentists</h1>
+  </div>
+    <p>At Smile Medical Center,
+       our highly experienced and certified 
+       dentists focus on providing exceptional,
+        personalized medical care tailored to your 
+        individual needs. Our comprehensive approach, 
+        which includes personalized guidance and advanced 
+        treatments, ensures you achieve optimal oral health,
+         perfect dental alignment,
+       and long-lasting dental wellness</p></div>
+    <div class="box">
+       <div class="box-title">
+  <img src="img\icons8-insurance-agent-50.png">
+<h1>Advanced Technology</h1></div>
+    <p>Our certified dentists use the latest dental technologies,
+       including digital imaging and laser dentistry,
+        to ensure precise and effective care.
+         These advanced tools enable us to detect early signs
+          of tooth decay, cavities, and gum disease, allowing 
+          for a proactive approach to your oral health. 
+          By identifying problems early, the Smile team 
+          provides precise preventive solutions that lead to 
+          better outcomes and reduce the need for extensive
+           treatments later.</p></div>
+    <div class="box">
+       <div class="box-title">
+   <img src="img\icons8-tooth-50.png">
+<h1>Insurance and Flexible Payment Options</h1></div>
+    <p>At our dental clinic, we accept a wide range of
+       insurance plans and offer flexible payment options
+        to suit various financial needs. We provide
+         customized payment plans for dental procedures 
+         and can assist you in adjusting them should your 
+         financial situation change. Our goal is to make
+          dental care accessible and affordable for
+           everyone, ensuring all patients receive the
+            high-quality treatment they deserve.
+
+</p></div>
+</section>
+
+<section id="section3" class="section3">
+  <div class="section3-container">
+
+    <div class="section3-header">
+      <div class="text-group">
+        <h1>Experience High Quality Dental Care at <b>Smille Medical Center – Our Smille Dental Center</b></h1>
+        <h3>Your Trusted Best Dental Clinic in Smille for Quality Care</h3>
+      </div>
+
+      <button class="section3-btn">Our Services</button>
+    </div>
+
+    <p class="section3-text">
+      At Rawnak Medical Center, we offer a wide range of comprehensive dental services designed to address all aspects of your oral health. Our mission is to provide high-quality, affordable dental care to everyone. Our services include braces, invisible and clear aligners, teeth whitening, temporary and composite fillings, both simple and complex tooth extractions, dentures, retainers, dental crowns, veneers, root canal treatments, Hollywood smile makeovers, scaling and polishing, and more.
+
+      <br><br>
+
+      Each treatment is personalized to meet the unique needs of our patients. We conduct in-depth consultations to understand your medical history, as many dental issues can stem from underlying health conditions. By considering your full health profile, our experienced dentist Doctor Mohamed orthodontist ajman ensure that the most suitable and effective treatment plan is tailored just for you.
+    </p>
+
+  </div>
+</section>
+
+<section id="section4">
+  <div class="text">
+    <p><b>Ouch!</b> Don’t let tooth pain hold you back<b> – visit Smille’s Top Dental Clinic for fast and effective relief!</b></p>
+    <h3>Contact Us Today (06)741 7995 / 050 193 6300</h3>
+  </div>
+  <img src="img\anxious-young-blonde-slavic-woman-putting-hand-her-face-looking.jpg" alt="Toothache" />
+</section>
+<section id="section5">
+
+  <!-- Container 1 -->
+  <div class="conteanar1">
+    <div class="text-left">
+      <h1>Our Clients Are Our Priority</h1>
+      <h3>Specialists at Rawnak Medical Center</h3>
+      <p>Specialists at Rawnak Medical Center– The Dental Hospital in Smille
+
+Our modern medical center in Ajman, UAE, we are committed to providing a wide range of orthodontic treatments that prioritize oral health and hygiene. Our mission is to create healthy smiles that boost your confidence while ensuring the best care for your teeth and jaws. We specialize in various types of braces to suit every patient’s needs, including traditional metal braces, ceramic braces, lingual braces, and invisible aligners. Each option is carefully designed to align your teeth and improve your oral health, while offering aesthetic and functional benefits.</p>
+    </div>
+    <img src="img\beautiful-girl-sitting-dentist-s-office.jpg" alt="Dental Treatments">
+  </div>
+
+  <div class="conteanar2">
+    <div class="text-right">
+      <p>Our experienced team of Dentist in Ajman works closely with you to develop personalized treatment plans, ensuring the highest standards of care. From addressing minor misalignments to complex jaw corrections, we are dedicated to helping you achieve a beautiful, confident smile. Discover how our affordable dental treatment in Ajman can transform your oral health and give you the smile you’ve always wanted. Visit us today to explore our complete solutions and take the first step toward a healthier, happier you!</p>
+      <ul>
+          <div class="about-point">
+  <i class="fa fa-check-circle"></i> 
+<li>Root Canal Treatment</li>
+</div>
+           <div class="about-point">
+  <i class="fa fa-check-circle"></i> 
+ <li>Dental Implants</li>
+</div>      
+          <div class="about-point">
+  <i class="fa fa-check-circle"></i> 
+<li>Dental Crowns</li>
+</div>      
+           <div class="about-point">
+  <i class="fa fa-check-circle"></i> 
+    <li>Dental Veneers</li>
+</div>      
+             <div class="about-point">
+  <i class="fa fa-check-circle"></i> 
+<li>Retainers</li>
+</div>
+        
+      </ul>
+    </div>
+    <img src="img\caroline-lm--m-4tYmtLlI-unsplash.jpg" alt="Dental Care">
+  </div>
+
+</section>
+<section class="section6">
+  <div class="flip-container">
+
+  <div class="flip-card">
+    <div class="flip-inner">
+
+
+      <div class="flip-front">
+       <img src="img\ChatGPT Image 11 يناير 2026، 10_13_05 ص.png" alt="Doctor">
+       </div>
+
+
+      <div class="flip-back">
+        <h3>Smile Dental Clinic</h3>
+        <p>Make your smile shine with Smile Dental Clinic.</p>
+      </div>
+
+    </div>
+  </div>
+
+    <div class="flip-card">
+    <div class="flip-inner">
+
+
+      <div class="flip-front">
+        <img src="img\ChatGPT Image 11 يناير 2026، 10_13_05 ص.png" alt="Doctor">
+      </div>
+
+      <div class="flip-back">
+        <h3>Smile Dental Clinic.</h3>
+        <p>Because your smile deserves the best — Smile Dental Clinic</p>
+      </div>
+
+    </div>
+  </div>
+    <div class="flip-card">
+    <div class="flip-inner">
+
+
+      <div class="flip-front">
+        <img src="img\ChatGPT Image 11 يناير 2026، 10_13_05 ص.png" alt="Doctor">
+       </div>
+
+
+      <div class="flip-back">
+        <h3>Smile Dental Clinic</h3>
+        <p>Your journey to a healthy, radiant smile starts at Smile Dental Clinic.</p>
+      </div>
+
+    </div>
+  </div>
+    <div class="flip-card">
+    <div class="flip-inner">
+
+
+      <div class="flip-front">
+       <img src="img\ChatGPT Image 11 يناير 2026، 10_13_05 ص.png" alt="Doctor">
+       </div>
+
+
+      <div class="flip-back">
+        <h3>Smile Dental Clinic</h3>
+        <p>Smile Dental Clinic… where care meets comfort.</p>
+      </div>
+
+    </div>
+  </div>
+  <div class="flip-card">
+    <div class="flip-inner">
+
+
+      <div class="flip-front">
+       <img src="img\ChatGPT Image 11 يناير 2026، 10_13_05 ص.png" alt="Doctor">
+       </div>
+
+      <div class="flip-back">
+        <h3>Smile Dental Clinic.</h3>
+        <p>Let your smile speak with expert care from Smile Dental Clinic.</p>
+      </div>
+
+    </div>
+  </div><div class="flip-card">
+    <div class="flip-inner">
+
+
+      <div class="flip-front">
+        <img src="img\ChatGPT Image 11 يناير 2026، 10_13_05 ص.png" alt="Doctor">
+      </div>
+
+      <div class="flip-back">
+        <h3>Smile Dental Clinic</h3>
+        <p>A brighter smile, renewed confidence — only at Smile Dental Clinic.</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</section>
+<section class="section7">
+  <h1>Benefits of choosing us for your Dental Treatment in Ajman</h1>
+<p>At Rawnak MC, we take pride in providing excellent dental care. Our team includes skilled and qualified dentists.</p>
+<p>They specialize in treating all kinds of dental issues. Our experts keep up with the latest in dental science and new technologies. They use this knowledge to provide high-quality treatment tailored to each patient’s needs.</p>
+<p>We focus on precision and accuracy. We dedicate ourselves to providing the  care to every patient.</p>
+<p>Our modern dental clinic in Ajman has the latest technology. We provide accurate diagnoses and effective treatments. This includes routine dental cleaning, teeth whitening, and advanced restorative procedures.</p>
+<p>We prioritize patient comfort, creating a welcoming environment where you feel at ease during every visit. Our team will help you learn about your oral health and treatment choices. This way, you can make informed decisions.</p>
+
+
+
+
+</section>
+<section id="faq" class="faq-section">
+  <div class="container">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <button class="faq-question">What services are offered at your dental clinics in Smille?</button>
+      <div class="faq-answer">
+        <p>Our dental clinics in Ajman provide a complete set of services. These include regular dental tests, teeth cleaning, fixing oral problems and improving its look through top facial features like braces for crooked or separated teeth. Our expert dentists are committed to giving tailored care for each patient and focus on your special needs.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How is your dental hospital in Smille different from others?</button>
+      <div class="faq-answer">
+        <p>Our dental hospital in Smille is different from others because we really care about people, have state-of-the-art equipment and a skilled group of dental experts. We focus on the latest technology and proven methods to make sure our patients get the best dental care in a comfortable place.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How can I schedule an appointment at your dental center?</button>
+      <div class="faq-answer">
+        <p>Making an appointment at our Smille dental center is simple. You can call us at +971 50 000 0000.and book an appointment with us. Our team is ready to serve you any time.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Are emergency dental services available at your dental clinics in Ajman?</button>
+      <div class="faq-answer">
+        <p>Yes, we know that dental emergencies can happen anytime. Our dental clinics in Smille are there to help you in case of any urgent dental problems. We have a team of experts who are ready to deal with emergencies right away. If you have a dental emergency, please call us at +971 50 000 0000. right away. We will make your care our top priority.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What sets your dental center apart in terms of patient care?</button>
+      <div class="faq-answer">
+        <p>Our dental clinic in Smille stands out because we put the needs of its patients first. We make sure we communicate openly, teach patients nicely and provide care in a kind way. Our team promises that every patient feels listened to and understood. We aim high in providing top-notch dental service.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="testimonials">
+  <h1>Hear From Our Happy Customers</h1>
+
+  <div class="testimonial-grid">
+
+    <div class="testimonial">
+      <div class="text">
+        <div class="name">
+          <span class="initial">A</span> Ahmed
+        </div>
+        <p>My teeth look perfect now thanks to their professional team. Truly life-changing!</p>
+        <div class="date">Feb 2025</div>
+      </div>
+
+    </div>
+
+    <div class="testimonial">
+      <div class="text">
+        <div class="name">
+          <span class="initial">N</span> Nada
+        </div>
+        <p>They explained everything clearly and the treatment was painless. Best dental clinic in Smille!</p>
+        <div class="date">Mar 2025</div>
+      </div>
+     
+    </div>
+
+    <div class="testimonial">
+      <div class="text">
+        <div class="name">
+          <span class="initial">A</span> Ayham
+        </div>
+        <p>Fast service, affordable prices, and excellent doctors. Thank you Smile Medical Center!</p>
+        <div class="date">Jan 2025</div>
+      </div>
+      
+    </div>
+
+    <div class="testimonial">
+      <div class="text">
+        <div class="name">
+          <span class="initial">B</span> Bassem
+        </div>
+        <p>Amazing and highly recommended.</p>
+        <div class="date">Feb 2025</div>
+      </div>
+     
+    </div>
+
+     <div class="testimonial">
+      <div class="text">
+        <div class="name">
+          <span class="initial">A</span> Alaa
+        </div>
+        <p>Very clean clinic with modern technology. The results exceeded my expectations.</p>
+        <div class="date">Feb 2025</div>
+      </div>
+    
+    </div>
+     <div class="testimonial">
+      <div class="text">
+        <div class="name">
+          <span class="initial">A</span> Asmaa
+        </div>
+        <p>I was nervous at first, but the team made me feel very comfortable. Highly recommended clinic!</p>
+        <div class="date">Feb 2025</div>
+      </div>
+    
+    </div>
+     <div class="testimonial">
+      <div class="text">
+        <div class="name">
+          <span class="initial">M</span> mohamed
+        </div>
+        <p>Amazing dental care! The doctors were very professional and friendly. I finally got the smile I always wanted.</p>
+        <div class="date">Feb 2025</div>
+      </div>
+     
+    </div>
+     <div class="testimonial">
+      <div class="text">
+        <div class="name">
+          <span class="initial">M</span> madhat
+        </div>
+        <p>Very professional and friendly dentist and staff.. Very recommendable.. Thank you so much.</p>
+        <div class="date">Feb 2025</div>
+      </div>
+      
+     
+    </div>
+     <div class="testimonial">
+      <div class="text">
+        <div class="name">
+          <span class="initial">A</span> Ahmed
+        </div>
+        <p>Excellent product quality.</p>
+        <div class="date">Feb 2025</div>
+      </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-main">
+
+ 
+    <div class="footer-brand">
+      <img src="img/ChatGPT Image 11 يناير 2026، 10_15_27 ص.png" alt="Rawnak MC Logo">
+  
+    </div>
+
+    <div class="footer-links">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="whyus.html">Why Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="ourteam.html">Our Team</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+      </ul>
+    </div>
+
+
+    <div class="footer-services">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Root Canal Treatment</a></li>
+        <li><a href="#">Dental Crowns</a></li>
+        <li><a href="#">Teeth Whitening</a></li>
+        <li><a href="#">Orthodontic Braces</a></li>
+        <li><a href="#">Invisible Aligners</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-services">
+      <h4>Other Services</h4>
+      <ul>
+        <li><a href="#">Certified Aligners</a></li>
+        <li><a href="#">Cosmetic Dentistry</a></li>
+        <li><a href="#">Dental Veneer</a></li>
+        <li><a href="#">Scaling and Polishing</a></li>
+      </ul>
+    </div>
+
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <ul>
+        <li>Phone: <a href="tel:+972020000000">+972 02 0000000</a></li>
+        <li>Mobile: <a href="tel:+97250000000">+972 50 000 000</a></li>
+        <li>Email: <a href="mailto:smille@gmail.com">smille@gmail.com</a></li>
+        <li>Address: New York, USA</li>
+      </ul>
+
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 boshra-elkateeb
+  </div>
+</footer>
+</body></html>
